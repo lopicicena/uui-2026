@@ -56,6 +56,4 @@ Tokom izrade seminarskog rada korišćen je ChatGPT kao pomoć pri razumevanju t
 
 Link ka pregledanom pull request-u drugog studenta i izvršenom code review-u biće dodat nakon obavljenog pregleda.
 
-## Code review
 
-Link ka pregledanom pull request-u drugog studenta i izvršenom code review-u biće dodat nakon obavljenog pregleda.
